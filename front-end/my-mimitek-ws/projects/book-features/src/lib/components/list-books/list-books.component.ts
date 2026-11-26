@@ -3,6 +3,7 @@ import { getAllBooApplication } from '../services/books.application';
 import { CommonModule } from '@angular/common';
 import { SearchStore } from 'search';
 
+
 @Component({
   selector: 'libdtbc-list-books',
   standalone: true,

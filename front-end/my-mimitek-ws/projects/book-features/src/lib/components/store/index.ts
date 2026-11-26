@@ -22,6 +22,7 @@ export const initialBookState: BooksState = {
 
  
 export const BooksStore = signalStore(
+    {providedIn: 'root'},
     withState(initialBookState),
     withMethods((store, bookInfra = inject(getAllBookInfrastructure)) => ({
         loadAll: rxMethod<string>(

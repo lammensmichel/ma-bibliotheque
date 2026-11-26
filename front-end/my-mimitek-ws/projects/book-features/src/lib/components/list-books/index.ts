@@ -5,7 +5,7 @@ import { inject } from "@angular/core";
 import { rxMethod } from "@ngrx/signals/rxjs-interop";
 import {  pipe, switchMap, tap } from "rxjs";
 import { tapResponse } from "@ngrx/operators";
-import { patchState, getAll, withMethods, withState } from "@ngrx/signals";
+import { patchState, withMethods, withState } from "@ngrx/signals";
 
 export interface BooksState{
     items: Books,
